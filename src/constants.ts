@@ -1,0 +1,107 @@
+import { Product } from './types';
+
+export const PRODUCTS: Product[] = [
+  {
+    id: '1',
+    name: 'Classic White Tee',
+    price: 25,
+    description: 'A premium cotton white t-shirt, perfect for any casual occasion. Breathable and durable.',
+    category: 'Men',
+    images: ['https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80'],
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: ['White', 'Black', 'Gray'],
+    isFeatured: true,
+  },
+  {
+    id: '2',
+    name: 'Floral Summer Dress',
+    price: 45,
+    description: 'Lightweight and elegant floral dress for those sunny summer days.',
+    category: 'Women',
+    images: ['https://images.unsplash.com/photo-1572804013307-a9a111dd824d?auto=format&fit=crop&w=800&q=80'],
+    sizes: ['XS', 'S', 'M', 'L'],
+    isFeatured: true,
+  },
+  {
+    id: '3',
+    name: 'Urban Sneakers',
+    price: 85,
+    description: 'Stylish and comfortable sneakers designed for the modern city explorer.',
+    category: 'Shoes',
+    images: ['https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80'],
+    sizes: ['40', '41', '42', '43', '44'],
+    isFeatured: true,
+  },
+  {
+    id: '4',
+    name: 'Leather Crossbody Bag',
+    price: 120,
+    description: 'Handcrafted genuine leather bag with adjustable strap and multiple compartments.',
+    category: 'Accessories',
+    images: ['https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80'],
+    isFeatured: true,
+  },
+  {
+    id: '5',
+    name: 'Slim Fit Denim',
+    price: 65,
+    description: 'Classic blue denim jeans with a modern slim fit cut.',
+    category: 'Men',
+    images: ['https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80'],
+    sizes: ['30', '32', '34', '36'],
+    isFeatured: true,
+  },
+  {
+    id: '6',
+    name: 'Silk Scarf',
+    price: 35,
+    description: 'Luxurious silk scarf with a unique artistic pattern.',
+    category: 'Accessories',
+    images: ['https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80'],
+    isFeatured: true,
+  },
+  {
+    id: '7',
+    name: 'Running Pro X',
+    price: 110,
+    description: 'High-performance running shoes with advanced cushioning technology.',
+    category: 'Shoes',
+    images: ['https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80'],
+    sizes: ['38', '39', '40', '41', '42'],
+    isFeatured: false,
+  },
+  {
+    id: '8',
+    name: 'Oversized Hoodie',
+    price: 55,
+    description: 'Cozy oversized hoodie made from soft fleece material.',
+    category: 'Women',
+    images: ['https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80'],
+    sizes: ['S', 'M', 'L'],
+    isFeatured: false,
+  }
+];
+
+export const TESTIMONIALS = [
+  {
+    id: '1',
+    name: 'Sarah Johnson',
+    role: 'Fashion Blogger',
+    content: 'The quality of the clothes is exceptional. I love the minimalistic design of the website!',
+    avatar: 'https://i.pravatar.cc/150?u=sarah',
+  },
+  {
+    id: '2',
+    name: 'Michael Chen',
+    role: 'Verified Buyer',
+    content: 'Fast shipping and the sneakers fit perfectly. Definitely my new favorite store.',
+    avatar: 'https://i.pravatar.cc/150?u=michael',
+  },
+  {
+    id: '3',
+    name: 'Elena Rodriguez',
+    role: 'Designer',
+    content: 'Great selection of accessories. The silk scarf is even more beautiful in person.',
+    avatar: 'https://i.pravatar.cc/150?u=elena',
+  }
+];
